@@ -111,7 +111,6 @@ Selected results from the full model comparison (see the notebook output for all
 .
 ├── code.ipynb                       # Full analysis: cleaning, EDA, modeling, evaluation
 ├── data.csv                         # Raw CEIC export (India macro series, 2011–2023)
-└── ECO723_Project_compressed.pdf    # Presentation deck
 ```
 
 ## Getting started
